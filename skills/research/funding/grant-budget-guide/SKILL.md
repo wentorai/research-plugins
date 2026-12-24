@@ -154,9 +154,11 @@ B. Equipment
 
 GPU Computing Server ($35,000): A dedicated server with 4 NVIDIA
 A100 GPUs is required for training the deep learning models
-described in Aim 2. Cloud computing was considered but would cost
-approximately $45,000 over the project period based on estimated
-compute hours, making a dedicated server more cost-effective.
+described in Aim 2. The planned work is 25,000 GPU-hours over three
+years (100 runs x 250 GPU-hours, measured in a pilot run). Renting
+the same GPUs would cost $45,000 at $1.80 per GPU-hour ([source of
+the rate], read on [date]), against $35,000 for the server and
+$[power, hosting and support] over the same period.
 
 C. Travel
 
@@ -169,13 +171,26 @@ results and recruit collaborators.
 
 D. Materials and Supplies
 
-Cloud computing ($5,000/year): AWS credits for preliminary
+Cloud computing ($4,260/year): AWS credits for preliminary
 analyses and data storage. Estimated 500 GPU-hours at $3/hour
-plus 10 TB storage at $0.023/GB/month.
+($1,500) plus 10 TB storage at $0.023/GB/month ($2,760), rates
+from [source], read on [date].
 
 Software licenses ($2,000/year): MATLAB license ($500),
 specialized neuroimaging analysis package ($1,500).
 ```
+
+### Pricing the Computing Line
+
+GPU prices move within weeks, so "about $3/hour" cannot be checked by a reviewer months later. Show the hours, the rate, where the rate comes from and the day it was read.
+
+1. **Hours first.** For each aim: runs x GPUs per run x hours per run. Take the hours from a pilot run, or cite a published run of similar size.
+2. **Then the rate, in this order:**
+   - your institution's published rate for its own cluster;
+   - time that costs the grant nothing, such as an [ACCESS](https://allocations.access-ci.org/project-types) or [NAIRR Pilot](https://nairrpilot.org/opportunities/allocations) allocation in the US;
+   - the list price of the cloud you will use, or a dated market rate. One example is [FastGPU's estimate page](https://fastgpu.co/gpu-cost-estimate), which prices the hours at the 30-day median across clouds and keeps the figures at one address.
+3. **Owning or renting.** Compare both for the same GPU-hours. Add power, hosting and support to the server, and say how much of its time the project will use.
+4. **Check the sum.** Every line should multiply out to the amount in its heading.
 
 ## Agency-Specific Rules
 
